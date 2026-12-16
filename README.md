@@ -35,7 +35,7 @@ I build products end to end and like the part where ML meets real users.
 | **AIHack Thailand 2026** · *private* | Credit-default prediction for a Japanese lender. Built the team's TabPFN feature set and one of two final submissions | TabPFN · LightGBM · XGBoost · Python |
 | **Social listening platform** · *private* | Tracked 6.7K+ posts across TikTok, Instagram, Xiaohongshu and X; LLM pipeline classified 7.1K+ Thai/Chinese comments for $0.88 total | Next.js · TimescaleDB · Docker · Gemini · DeepSeek |
 | **[Opticam](https://github.com/Dojbat/Opticam)** | Real-time drowsiness detection dash cam with low-light enhancement | YOLOv8 · OpenCV |
-| **[nerve_segment](https://github.com/Dojbat/nerve_segment)** | Nerve segmentation model | Python · Jupyter |
+| **[nerve_segment](https://github.com/Dojbat/nerve_segment)** | Nerve segmentation comparing U-Net and DeepLabV3; U-Net reaches 0.80 Dice on the test set | PyTorch · U-Net · DeepLabV3 |
 
 ---
 
