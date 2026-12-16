@@ -6,10 +6,10 @@
 <p align="center"><b>Full-Stack &amp; AI Engineer</b> · Bangkok</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/thanakit-thanasuwanditee-909487291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:wavethanakit@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://doi.org/10.1109/JCSSE68839.2026.11596870"><img src="https://img.shields.io/badge/IEEE%20JCSSE%202026-Paper-00629B?style=flat&logo=ieee&logoColor=white" alt="IEEE paper" /></a>
-  <a href="https://sonaraudiobooks.com"><img src="https://img.shields.io/badge/Live-sonaraudiobooks.com-111827?style=flat&logo=googlechrome&logoColor=white" alt="Sonar Audiobooks" /></a>
+  <a href="https://www.linkedin.com/in/thanakit-thanasuwanditee-909487291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjQuNSIgcj0iMi4zIi8%2BPHBhdGggZD0iTTEwIDloMy44djEuN2MuNi0xLjEgMi0yIDMuOS0yIDMuNiAwIDQuMyAyLjMgNC4zIDUuNFYyMWgtNHYtNmMwLTEuNSAwLTMuMy0yLTMuM3MtMi4zIDEuNi0yLjMgMy4yVjIxSDEweiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:wavethanakit@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://doi.org/10.1109/JCSSE68839.2026.11596870"><img src="https://img.shields.io/badge/IEEE%20JCSSE%202026%20Paper-00629B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNiAyLjVoOGw1IDVWMjEuNUg2eiIvPjxwYXRoIGQ9Ik0xNCAyLjV2NWg1TTkgMTJoN005IDE2aDciLz48L3N2Zz4%3D&logoColor=white" alt="IEEE JCSSE 2026 paper" /></a>
+  <a href="https://sonaraudiobooks.com"><img src="https://img.shields.io/badge/sonaraudiobooks.com-111827?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5LjUiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQuMiIgcnk9IjkuNSIvPjxwYXRoIGQ9Ik0yLjUgMTJoMTlNNCA3aDE2TTQgMTdoMTYiLz48L3N2Zz4%3D&logoColor=white" alt="sonaraudiobooks.com" /></a>
 </p>
 
 ---
