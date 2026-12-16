@@ -1,7 +1,9 @@
-<!-- Banner: replace the src below with your own image (e.g. upload banner.png to this repo and use "banner.png") -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:2563eb&text=Thanakit%20Thanasuwanditee&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer%20%C2%B7%20Bangkok&descAlignY=58&descSize=16" alt="Thanakit Thanasuwanditee" width="100%" />
+  <img src="https://github.com/Dojbat.png" alt="Thanakit Thanasuwanditee" width="140" style="border-radius:50%" />
 </p>
+
+<h1 align="center">Thanakit Thanasuwanditee</h1>
+<p align="center"><b>Full-Stack &amp; AI Engineer</b> · Bangkok</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/thanakit-thanasuwanditee-909487291/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
